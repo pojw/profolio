@@ -27,15 +27,36 @@ a {
   text-decoration: none;
 }
 
+.project-grid {
+  display: grid;
+  gap: clamp(28px, 5vw, 72px);
+}
+
 .project-card {
   border-radius: 8px;
+}
+
+.project-card-cutcare {
+  background: #e6f0ea;
+}
+
+.project-card-debate {
+  background: #f3e5df;
+}
+
+.project-card-stitch {
+  background: #e4eaf2;
+}
+
+.project-card-body {
+  text-align: center;
 }
 
 .project-visual {
   position: relative;
   display: grid;
   min-height: 180px;
-  place-items: end start;
+  place-items: center;
   overflow: hidden;
   padding: 18px;
   isolation: isolate;
@@ -68,6 +89,7 @@ a {
   font-size: 1.9rem;
   font-weight: 900;
   line-height: 0.95;
+  text-align: center;
   text-shadow: 0 2px 18px rgb(0 0 0 / 24%);
 }
 
@@ -100,5 +122,18 @@ a {
 @media (max-width: 640px) {
   .project-visual {
     min-height: 150px;
+  }
+}
+
+@media (min-width: 640px) {
+  .project-grid {
+    grid-template-columns: minmax(260px, 68%);
+    justify-content: center;
+  }
+}
+
+@media (min-width: 1024px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(260px, 25vw));
   }
 }

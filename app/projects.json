@@ -1,0 +1,29 @@
+[
+  {
+    "name": "CutCare",
+    "label": "Healthcare concept",
+    "description": "A care-focused project placeholder for helping people understand appointments, recovery steps, or grooming and wellness services with less friction.",
+    "skills": ["Product thinking", "UI design", "User research"],
+    "impact": "Designed to make care information easier to scan and act on for everyday users.",
+    "accent": "cutcare",
+    "link": "https://cutcare.jaylinhernandez.com/"
+  },
+  {
+    "name": "Debate Learning",
+    "label": "Learning tool",
+    "description": "A learning project placeholder built around helping students practice arguments, organize evidence, and improve speaking confidence.",
+    "skills": ["Education design", "Content systems", "Practice flows"],
+    "impact": "Created a clearer path from research notes to confident debate preparation.",
+    "accent": "debate",
+    "link": "https://debatelearning.jaylinhernandez.com"
+  },
+  {
+    "name": "Stitch",
+    "label": "Creative app",
+    "description": "A project placeholder for stitching ideas, visuals, or tasks together into one simple workspace that feels organized from the start.",
+    "skills": ["Frontend design", "Interaction design", "Prototyping"],
+    "impact": "Explored how small tools can connect scattered work into a useful whole.",
+    "accent": "stitch",
+    "link": "https://stitchapp.net"
+  }
+]
