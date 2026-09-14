@@ -1,29 +1,32 @@
 [
   {
+    "order": 1,
     "name": "CutCare",
-    "label": "Healthcare concept",
-    "description": "A care-focused project placeholder for helping people understand appointments, recovery steps, or grooming and wellness services with less friction.",
-    "skills": ["Product thinking", "UI design", "User research"],
-    "impact": "Designed to make care information easier to scan and act on for everyday users.",
+    "label": "Haircare & Barber Platform",
+    "description": "A full-stack application designed to improve the experience between barbers and clients through personalized haircut recommendations, haircare guidance, and streamlined appointment management.",
+    "skills": ["Full-Stack Development", "UI/UX", "Product Design"],
+    "impact": "Built more than 25 application screens focused on making personalized haircare information and client-barber interactions easier to access and use.",
     "accent": "cutcare",
     "link": "https://cutcare.jaylinhernandez.com/"
   },
   {
+    "order": 2,
     "name": "Debate Learning",
-    "label": "Learning tool",
-    "description": "A learning project placeholder built around helping students practice arguments, organize evidence, and improve speaking confidence.",
-    "skills": ["Education design", "Content systems", "Practice flows"],
-    "impact": "Created a clearer path from research notes to confident debate preparation.",
+    "label": "AI-Powered Learning Tool",
+    "description": "An AI-powered learning platform designed to transform educational material into structured resources that help students understand, review, and practice complex topics.",
+    "skills": ["Artificial Intelligence", "Data Processing", "Education Technology"],
+    "impact": "Developed a pipeline for extracting information from slides and larger content batches, generating learning material, and validating the resulting knowledge.",
     "accent": "debate",
     "link": "https://debatelearning.jaylinhernandez.com"
   },
   {
+    "order": 3,
     "name": "Stitch",
-    "label": "Creative app",
-    "description": "A project placeholder for stitching ideas, visuals, or tasks together into one simple workspace that feels organized from the start.",
-    "skills": ["Frontend design", "Interaction design", "Prototyping"],
-    "impact": "Explored how small tools can connect scattered work into a useful whole.",
+    "label": "Social & Collaboration Platform",
+    "description": "A full-stack platform designed to make collaboration between users and businesses more seamless, including an in-app digital contract negotiation workflow.",
+    "skills": ["Full-Stack Development", "Product Development", "UI/UX"],
+    "impact": "Built core product experiences across more than a dozen screens, including discovery, profiles, settings, and contract workflows while incorporating feedback from product advisory meetings.",
     "accent": "stitch",
-    "link": "https://stitchapp.net"
+    "link": "https://stitch.jaylinhernandez.com"
   }
 ]
