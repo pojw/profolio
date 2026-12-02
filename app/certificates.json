@@ -1,0 +1,20 @@
+[
+  {
+    "id": "deep-learning",
+    "name": "Deep Learning Specialization",
+    "issuer": "DeepLearning.AI / Andrew Ng",
+    "dates": "Mar 2026 – Jun 2026",
+    "courseCount": 5,
+    "workload": "About 130 hours over 3 months at 10 hours per week.",
+    "learned": "Built and optimized TensorFlow models including CNNs, RNNs, LSTMs, and Transformer-based architectures. Practiced regularization, batch normalization, and hyperparameter tuning.",
+    "skills": ["TensorFlow", "CNNs", "RNNs", "LSTMs", "Transformers", "Model optimization"],
+    "programUrl": "https://www.coursera.org/specializations/deep-learning"
+  },
+  {
+    "id": "entrepreneurship",
+    "name": "Certificate in Entrepreneurship and Innovation",
+    "issuer": "Purdue University",
+    "status": "In progress · 5 courses, 3 credits each",
+    "programUrl": "https://www.purdue.edu/entr/requirements/"
+  }
+]

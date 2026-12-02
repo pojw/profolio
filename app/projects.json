@@ -1,32 +1,75 @@
 [
   {
-    "order": 1,
-    "name": "CutCare",
-    "label": "Haircare & Barber Platform",
-    "description": "A full-stack application designed to improve the experience between barbers and clients through personalized haircut recommendations, haircare guidance, and streamlined appointment management.",
-    "skills": ["Full-Stack Development", "UI/UX", "Product Design"],
-    "impact": "Built more than 25 application screens focused on making personalized haircare information and client-barber interactions easier to access and use.",
-    "accent": "cutcare",
-    "link": "https://cutcare.jaylinhernandez.com/"
-  },
-  {
-    "order": 2,
+    "slug": "debate-learning",
     "name": "Debate Learning",
-    "label": "AI-Powered Learning Tool",
-    "description": "An AI-powered learning platform designed to transform educational material into structured resources that help students understand, review, and practice complex topics.",
-    "skills": ["Artificial Intelligence", "Data Processing", "Education Technology"],
-    "impact": "Developed a pipeline for extracting information from slides and larger content batches, generating learning material, and validating the resulting knowledge.",
-    "accent": "debate",
-    "link": "https://debatelearning.jaylinhernandez.com"
+    "cover": "/projects/debate-learning/debatelearning-logo.png",
+    "label": "AI content generation platform",
+    "dates": "Jun 2026 – Aug 2026",
+    "description": "Turns source documents into validated knowledge, structured debate transcripts, and synthesized audio.",
+    "skills": [
+      "Next.js",
+      "FastAPI",
+      "PostgreSQL",
+      "Vector search",
+      "Self-hosted LLMs",
+      "F5-TTS"
+    ],
+    "link": "https://debatelearning.jaylinhernandez.com",
+    "preview": {
+      "heading": "From documents to audio debates",
+      "steps": [
+        "Validate source knowledge",
+        "Generate a debate transcript",
+        "Synthesize audio"
+      ],
+      "caption": "The pipeline validates source knowledge, generates a structured debate transcript, and produces audio with F5-TTS."
+    }
   },
   {
-    "order": 3,
+    "slug": "cutcare",
+    "name": "CutCare",
+    "cover": "/projects/cutcare/icon.png",
+    "label": "Full-stack iOS application",
+    "dates": "Apr 2026 – Jul 2026",
+    "description": "Provides personalized haircut guidance using a knowledge base of 25+ documents on styles, products, and barber-client recommendations.",
+    "skills": [
+      "iOS development",
+      "RAG",
+      "Vector embeddings",
+      "Cosine similarity",
+      "Semantic ranking"
+    ],
+    "link": "https://cutcare.jaylinhernandez.com/",
+    "preview": {
+      "heading": "Personalized haircut guidance",
+      "steps": [
+        "Ask a haircut question",
+        "Retrieve relevant guidance",
+        "Generate a recommendation"
+      ],
+      "caption": "The chatbot retrieves and ranks relevant guidance from a custom knowledge base before generating a recommendation."
+    }
+  },
+  {
+    "slug": "stitch",
     "name": "Stitch",
-    "label": "Social & Collaboration Platform",
-    "description": "A full-stack platform designed to make collaboration between users and businesses more seamless, including an in-app digital contract negotiation workflow.",
-    "skills": ["Full-Stack Development", "Product Development", "UI/UX"],
-    "impact": "Built core product experiences across more than a dozen screens, including discovery, profiles, settings, and contract workflows while incorporating feedback from product advisory meetings.",
-    "accent": "stitch",
-    "link": "https://stitch.jaylinhernandez.com"
+    "label": "Social and collaboration platform",
+    "description": "Connects users and businesses and gives them a place to negotiate contracts inside the app.",
+    "skills": [
+      "Full-stack development",
+      "Product development",
+      "UI/UX"
+    ],
+    "link": "https://stitch.jaylinhernandez.com",
+    "preview": {
+      "heading": "The collaboration experience",
+      "steps": [
+        "Discover businesses",
+        "Explore profiles",
+        "Negotiate contracts"
+      ],
+      "caption": "A sample path through the discovery, profile, and contract features."
+    },
+    "professional": true
   }
 ]

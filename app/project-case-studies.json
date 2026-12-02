@@ -1,0 +1,82 @@
+{
+  "debate-learning": {
+    "logo": "/projects/debate-learning/debatelearning-logo.png",
+    "overview": "DebateLearning converts dense class PDFs and slide decks into listenable debate episodes. The speakers explain, question, and reframe the course material so students can review it in a conversational format.",
+    "process": [
+      ["Upload a PDF or slide deck", "The private studio saves the file, creates a job record, and starts the FastAPI background pipeline."],
+      ["Extract information", "The pipeline converts PPTX files to PDF when needed, then reads the page text and renders page images for multimodal extraction."],
+      ["Create a knowledge base", "The system extracts knowledge per slide, summarizes batches, and merges both layers into a single knowledge document."],
+      ["Retrieve related lessons", "PostgreSQL and pgvector find relevant material from earlier uploads to support the new episode."],
+      ["Create a transcript", "The model drafts a debate script, checks each event against the source knowledge, and polishes the wording for spoken delivery."],
+      ["Create audio", "F5-TTS generates speaker-specific clips and combines them into one episode."],
+      ["Save results", "The completed job saves the knowledge document, transcript, and audio for later review or sharing."]
+    ],
+    "description": "The project pairs a public Next.js showcase with a private creation studio. I built the FastAPI generation pipeline, integrated a self-hosted language model and F5-TTS, and added PostgreSQL vector search so episodes can reuse related knowledge.",
+    "problem": "Long PDFs, slide decks, and notes can be hard to revisit during a busy week. DebateLearning gives students an audio review option that explains the same material from multiple perspectives.",
+    "results": "Students can choose a podcast style that fits how they like to learn and turn their slides or PDFs into an audio introduction to a new topic. In debate style, two speakers explore the main ideas from different angles, and students can follow along with the transcript.",
+    "showResultsPreview": false,
+    "technical": "The implementation covers protected routes, environment-based deployment, API rewrites, file uploads, job polling, audio playback, and publishing saved artifacts through a separate public showcase.",
+    "technologies": ["React", "Tailwind CSS", "pgvector"]
+  },
+  "cutcare": {
+    "logo": "/projects/cutcare/icon.png",
+    "overview": "CutCare brings appointment scheduling, client communication, and personalized haircut guidance into one iOS app with separate client and barber experiences.",
+    "process": [
+      ["Upload hair photos", "The client adds front, side, and back photos to document their current hair."],
+      ["Extract hair information", "The AI service checks photo quality and converts each angle into structured hair profile fields."],
+      ["Confirm the hair profile", "The client reviews and corrects the generated details before saving them."],
+      ["Retrieve haircut knowledge", "The app combines the client's question and saved profile with relevant guidance retrieved by vector similarity."],
+      ["Create a recommendation", "The chatbot uses the retrieved context to suggest styles, products, and notes the client can take to their barber."],
+      ["Save the context", "The confirmed profile and approved analysis stay available for future recommendations."]
+    ],
+    "description": "CutCare connects booking, messaging, notifications, and hair profiles. I built the retrieval pipeline over a knowledge base of more than 25 documents, and the photo-review workflow that lets clients confirm their profile before the app reuses it.",
+    "problem": "While cutting hair at Purdue, I was entering appointments into my calendar by hand and answering many of the same questions about services and bookings. I wanted one place to organize appointments and help clients describe what they wanted before arriving.",
+    "results": "The app has working client and barber flows for onboarding, booking management, messaging, and AI-assisted haircut guidance. These screens show the client booking and hair-profile workflows alongside the barber dashboard.",
+    "images": [
+      {
+        "src": "/projects/cutcare/client-booking.png",
+        "width": 1170,
+        "height": 2532,
+        "title": "Client booking",
+        "caption": "Clients review services and pricing before requesting an appointment."
+      },
+      {
+        "src": "/projects/cutcare/client-hair-results.png",
+        "width": 1170,
+        "height": 2532,
+        "title": "Hair profile review",
+        "caption": "Clients review and correct the extracted details before saving a profile."
+      },
+      {
+        "src": "/projects/cutcare/client-ai-assistant.png",
+        "width": 1170,
+        "height": 2532,
+        "title": "AI hair assistant",
+        "caption": "Clients ask about styles, products, and how to describe a cut to their barber."
+      },
+      {
+        "src": "/projects/cutcare/barber-dashboard.png",
+        "width": 1320,
+        "height": 2868,
+        "title": "Barber dashboard",
+        "caption": "Barbers can see upcoming appointments, clients, and notes in one view."
+      }
+    ],
+    "technical": "The recommendation workflow uses embeddings, cosine similarity, and semantic ranking. The app ties those results to structured profiles, cloud functions, and booking workflows."
+  },
+  "stitch": {
+    "overview": "Stitch is a mobile platform for creators and businesses to discover each other, match on opportunities, and manage collaboration in one place.",
+    "process": [
+      ["Create profiles", "Creators and businesses enter through role-based onboarding and add the information needed for discovery."],
+      ["Post campaigns", "Businesses describe their campaign goals, dates, and budget so creators can assess the opportunity."],
+      ["Discover opportunities", "Creators browse campaign cards, and businesses review creator profiles."],
+      ["Match and start a conversation", "Mutual interest creates a match, which gives both sides an in-app channel for messaging."],
+      ["Manage agreements", "Creators and businesses can draft, review, and manage agreements in the app."]
+    ],
+    "description": "I built the in-app contract workflow and delivered 12 user-facing screens, including the swipe-based feed, profile, and settings. I also led stakeholder discussions and turned feedback from six advisory members into engineering tasks.",
+    "problem": "Creator partnerships often begin across direct messages, social profiles, and spreadsheets. Both sides need enough information to judge whether an opportunity fits before they invest time in negotiations.",
+    "results": "The mobile app brings role-based onboarding, profiles, campaigns, discovery, matching, messaging, and agreements into a shared workflow. Release work also covered reporting and marketplace payment planning.",
+    "technical": "The project uses React Native, Expo, EAS, and TypeScript. My work covered mobile interaction design, product development, and turning stakeholder feedback into implementation work.",
+    "technologies": ["React Native", "Expo", "EAS", "TypeScript"]
+  }
+}

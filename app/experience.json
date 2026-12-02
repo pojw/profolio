@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sbec",
+    "mark": "SBEC",
+    "organization": "Small Business Engineering Club (SBEC)",
+    "role": "Technical Lead",
+    "dates": "Sep 2026 – Present",
+    "summary": "I lead a 10-member engineering team building an inventory, ordering, and production platform for two local retail locations.",
+    "highlights": [
+      "Designed a full-stack platform for large-batch donut orders, with customer scanning, order routing, an admin dashboard, backend APIs, and PostgreSQL.",
+      "Integrated Init Booking into checkout to connect customer orders with dashboard updates and pickup scheduling."
+    ],
+    "skills": ["Technical leadership", "Full-stack development", "REST APIs", "PostgreSQL"]
+  },
+  {
+    "id": "stitch-digital",
+    "mark": "SD",
+    "organization": "Stitch Digital",
+    "role": "Software Developer",
+    "dates": "Jan 2026 – Present",
+    "summary": "I develop mobile features for a platform that connects users and businesses.",
+    "highlights": [
+      "Built an in-app workflow for creators and businesses to draft, review, and manage agreements.",
+      "Delivered 12 user-facing screens, including the swipe-based home feed, profile, and settings flows.",
+      "Led stakeholder discussions and turned feedback from six advisory members into engineering tasks."
+    ],
+    "skills": ["Mobile development", "UI/UX", "Product development"]
+  }
+]

@@ -1,29 +1,24 @@
-
-
+import Link from "next/link";
+import Image from "next/image";
+import ProjectVisual from "./project-visual";
 
 export default function Card({ details }) {
   return (
-    <a className="project-card" href={details.link} target="_blank" rel="noreferrer">
-      <div className="project-main">
-        <div className="project-topline">
+    <article className="project-entry">
+      <Link className="project-card" href={`/projects/${details.slug}`}>
+        {details.cover ? (
+          <div className={`project-cover ${details.slug}`}>
+            <Image src={details.cover} width={74} height={74} alt="" />
+          </div>
+        ) : <ProjectVisual project={details} />}
+        <div className="project-copy">
+          <p className="project-label">{details.label}</p>
           <h3>{details.name}</h3>
-          <span className="project-cta">
-            View details
-            <span className="project-cta-icon" aria-hidden="true">
-              ↗
-            </span>
-          </span>
+          {details.dates && <p className="entry-meta">{details.dates}</p>}
+          <p className="project-description">{details.description}</p>
+          <span className="project-cta">View project</span>
         </div>
-        <p className="project-label">{details.label}</p>
-        <p>{details.description}</p>
-        <p className="project-impact">{details.impact}</p>
-      </div>
-
-      <div className="skills" aria-label={`${details.name} skills`}>
-        {details.skills.map((skill, index) => (
-          <span key={index}>{skill}</span>
-        ))}
-      </div>
-    </a>
-  )
+      </Link>
+    </article>
+  );
 }

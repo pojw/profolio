@@ -1,10 +1,12 @@
+import ResumeViewer from "./resume-viewer";
 
-
-
-export default function PortHeader(){
-    return(
-        <header className="header">
-            <h1>Jaylin Hernandez</h1>
-        </header>
-    )
+export function ContactLinks({ showEmail = true }) {
+  return (
+    <div className="contact-links">
+      <a href="https://github.com/pojw">GitHub</a>
+      <a href="https://www.linkedin.com/in/jaylin-hernandez-852182338/">LinkedIn</a>
+      <ResumeViewer />
+      {showEmail && <a href="mailto:jaylinhernandez25@gmail.com">Email</a>}
+    </div>
+  );
 }
